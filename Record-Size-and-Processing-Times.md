@@ -1,4 +1,8 @@
-Running a set of MARC21 records through a simple XML conversion, using a scala script with marc4j to handle the MARC data.  The scala code is in this gist: https://gist.github.com/darrenleeweber/cd95783f7f4a4ea88059ade8c246505b
+Running a set of MARC21 records through a simple XML conversion, using a scala script with marc4j to handle the MARC data.  A simple scala script is in this gist:
+- https://gist.github.com/darrenleeweber/cd95783f7f4a4ea88059ade8c246505b
+
+Another scala script to use a spark RDD is in this gist:
+- https://gist.github.com/Maatary/e34af21f51138ea5b6fbbb8bfa26f2f0
 
 ```
 **** Records Processed:
