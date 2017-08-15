@@ -4,6 +4,8 @@ Running a set of MARC21 records through a simple XML conversion, using a scala s
 Another scala script to use a spark RDD is in this gist:
 - https://gist.github.com/Maatary/e34af21f51138ea5b6fbbb8bfa26f2f0
 
+SirsiDynix has a max limit to the MARC21 binary file:  approx. 64Kb
+
 ```
 **** Records Processed:
 12024
