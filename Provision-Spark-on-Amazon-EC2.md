@@ -19,3 +19,10 @@ Spark standalone cluster started at http://ec2-52-41-0-58.us-west-2.compute.amaz
 Ganglia started at http://ec2-52-41-0-58.us-west-2.compute.amazonaws.com:5080/ganglia
 Done!
 ```
+
+
+## Login
+
+```
+./spark-ec2 -k ld4p -i ld4p.pem -r us-west-2 login ld4p-spark
+```
