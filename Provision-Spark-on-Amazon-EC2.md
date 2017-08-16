@@ -3,6 +3,7 @@ Update:  There is work in progress to update the installed versions in
 
 For some detailed instructions on doing it by-hand:
 - https://sparkour.urizone.net/recipes/installing-ec2/
+- https://sparkour.urizone.net/recipes/spark-ec2/#03
 
 An ld4p-spark cluser can be created using:
 ```
