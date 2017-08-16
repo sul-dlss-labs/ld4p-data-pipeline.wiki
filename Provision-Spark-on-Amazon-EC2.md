@@ -1,6 +1,9 @@
 Update:  There is work in progress to update the installed versions in
 - https://github.com/sul-dlss/spark-ec2/ - branch spark-2.2.0
 
+For some detailed instructions on doing it by-hand:
+- https://sparkour.urizone.net/recipes/installing-ec2/
+
 An ld4p-spark cluser can be created using:
 ```
 git clone git@github.com:amplab/spark-ec2.git
