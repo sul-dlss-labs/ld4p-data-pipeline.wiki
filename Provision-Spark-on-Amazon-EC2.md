@@ -9,6 +9,9 @@ For some detailed instructions on doing it by-hand:
 Also looking for puppet recipes and deployment management, e.g.
 - https://github.com/adobe-research/spark-cluster-deployment
 
+One of the guys from code4lib-norcal recently recommended using terraform, e.g.
+- https://github.com/hashicorp/atlas-examples/tree/master/spark
+
 
 An ld4p-spark cluser can be created using:
 ```
