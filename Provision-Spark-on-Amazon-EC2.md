@@ -5,6 +5,10 @@ For some detailed instructions on doing it by-hand:
 - https://sparkour.urizone.net/recipes/installing-ec2/
 - https://sparkour.urizone.net/recipes/spark-ec2/#03
 
+Also looking for puppet recipes and deployment management, e.g.
+- https://github.com/adobe-research/spark-cluster-deployment
+
+
 An ld4p-spark cluser can be created using:
 ```
 git clone git@github.com:amplab/spark-ec2.git
