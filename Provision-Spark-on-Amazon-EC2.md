@@ -3,7 +3,8 @@ Update:  There is work in progress to update the installed versions in
 
 For some detailed instructions on doing it by-hand:
 - https://sparkour.urizone.net/recipes/installing-ec2/
-- https://sparkour.urizone.net/recipes/spark-ec2/#03
+  - https://sparkour.urizone.net/recipes/spark-ec2/#03
+- http://blog.insightdatalabs.com/spark-cluster-step-by-step/
 
 Also looking for puppet recipes and deployment management, e.g.
 - https://github.com/adobe-research/spark-cluster-deployment
