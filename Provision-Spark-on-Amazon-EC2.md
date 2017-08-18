@@ -5,6 +5,8 @@ For some detailed instructions on doing it by-hand:
 - https://sparkour.urizone.net/recipes/installing-ec2/
   - https://sparkour.urizone.net/recipes/spark-ec2/#03
 - http://blog.insightdatalabs.com/spark-cluster-step-by-step/
+- if we need hadoop, this might help (hadoop 2.6 on ubuntu 14.04):
+  - http://www.bogotobogo.com/Hadoop/BigData_hadoop_Install_on_ubuntu_single_node_cluster.php
 
 Also looking for puppet recipes and deployment management, e.g.
 - https://github.com/adobe-research/spark-cluster-deployment
