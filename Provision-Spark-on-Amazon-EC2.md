@@ -10,6 +10,10 @@ For some detailed instructions on doing it by-hand:
 
 Also looking for puppet recipes and deployment management, e.g.
 - https://github.com/adobe-research/spark-cluster-deployment
+- For running spark on mesos
+  - https://github.com/deric/puppet-mesos
+  - https://github.com/deric/puppet-zookeeper
+  - https://github.com/garethr/garethr-docker
 
 One of the guys from code4lib-norcal recently recommended using terraform, e.g.
 - https://github.com/hashicorp/atlas-examples/tree/master/spark
