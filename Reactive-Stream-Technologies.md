@@ -11,3 +11,5 @@
 * [Learn Lesson from Paypal: Implementing BackPressure with Akka Stream and Kafka](https://info.lightbend.com/webinar-lessons-learned-from-paypal-back-pressure-with-akka-streams-and-kafka.html?utm_source=website&utm_medium=learn-resource-center&utm_campaign=WBN-2016-Nov-Fast-Data-Lessons-Learned-From-Paypal&utm_term=none&utm_content=none&_ga=2.261577355.74508282.1504728931-760865218.1504409379)
 
 * [Mastering AKKA - Chapter 6 - Going with the Flow with Akka](https://www.packtpub.com/application-development/mastering-akka)
+
+* [Akka in Action - Chapter 13 - Streaming](https://www.manning.com/books/akka-in-action) 
