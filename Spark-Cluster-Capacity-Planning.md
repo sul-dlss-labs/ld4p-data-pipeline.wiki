@@ -56,7 +56,7 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
 
 ### Estimation
-Using a prototype of our final application we have measured (i) the average processing time for a marc21 to Bibframe record conversion, (ii) and the average maximum size that a Record takes in memory. 
+Using a prototype of our final application (see Demo/EstimatorStreaming) we have measured (i) the average processing time for a marc21 to Bibframe record conversion, (ii) and the average maximum size that a Record takes in memory. 
 
 
 **Processing time** 
