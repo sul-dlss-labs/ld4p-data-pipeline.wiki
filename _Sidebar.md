@@ -1,14 +1,20 @@
 # Overview
+
+[[Impact Map]]
+
+[[Architecture]]
+
+[[Spark - Kafka - Akka-Stream]]
+
+[[Fast Ingestion and Consumption with Reactive Streams: Akka-Stream]]
+
+# Capacity Planning
+
 [[Spark Cluster Capacity Planning Heuristic]]
 
-[[Fast Ingestion and Consumption with Reactive Streams]]
+[[Stardog Capacity Planning]]
 
-[[Features]]
-
-[[Examples]]
-
-# Test design
-[[Interfaces]]
+[[Kafka Capacity Planning]]
 
 [[XML specification]]
 
