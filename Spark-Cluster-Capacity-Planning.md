@@ -16,6 +16,8 @@ Given that the Dump scenario do actually outpace the update scenario in term of 
 
 ***
 
+### **Heuristic**
+
 * Step1: decide your processing time requirement
 
     * How many records do you need to process within what time constraint ?
