@@ -18,6 +18,10 @@ Given that the Dump scenario do actually outpace the update scenario in term of 
 
 ### **Heuristic**
 
+The heuristic provide for the minimal requirement, it is not in any way the exact size that you will need, it will however provide for your lower bound. 
+
+Note, we are using spark streaming, to process our dump. This has the advantage that we do not need to try to load all our dump in memory to be able to process it. Also it allow to have the result available as they are being processed, rather than wait that the full dump is processed before starting to see some results. 
+
 * Step1: decide your processing time requirement
 
     * How many records do you need to process within what time constraint ?
