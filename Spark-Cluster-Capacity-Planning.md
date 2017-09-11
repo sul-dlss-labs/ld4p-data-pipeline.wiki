@@ -1,3 +1,5 @@
+Work in Progress
+
 ### **Intro**
 
 A Spark cluster is in essence a multi-node (i.e. distributed) parallel processing engine. Hence, the first phase of deploying your distributed application for your problem at hand, is to size your cluster to meet your requirements. This activity is what is called Cluster Capacity Planning. In the following we will present an heuristic that can be applied for it, by showcasing how we have actually applied it for our problem. 
