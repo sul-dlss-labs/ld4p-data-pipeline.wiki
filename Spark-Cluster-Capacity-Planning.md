@@ -20,12 +20,13 @@ Given that the Dump scenario do actually outpace the update scenario in term of 
 
 The heuristic provide for the minimal requirement, it is not in any way the exact size that you will need, it will however provide for your lower bound. 
 
-Note, we are using spark streaming, to process our dump. This has the advantage that we do not need to try to load all our dump in memory to be able to process it. Also it allow to have the result available as they are being processed, rather than wait that the full dump is processed before starting to see some results. 
+Note, we are using spark streaming, to process our dump. This has the advantage that we do not need to try to load all our dump in memory to be able to process it. Also it allows to have the result available as they are being processed, rather than wait that the full dump is processed before starting to see some results. 
 
 * Step1: decide your processing time requirement
 
     * How many records do you need to process within what time constraint ?
-
+    * 1,5 millions under 30 minutes
+    
 * Step2:
 
     * Apply the following formula to find out the number of Parallel Processing you will need:
@@ -34,8 +35,8 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
         * The formula simply means: given the total number of record, how many set of records do i need to 
           process in parallel for my total processing time to be under a certain time constraint. 
-          This knowing that this set will be processed in sequence, and that its total time will be the 
-          number of record in the set multiple by the processing time of one record.
+          This knowing that these set will be processed in sequence, and that the total time for one set will be the 
+          number of records in the set multiple by the processing time of one record.
 
     * With the Number of Parallel Processing determine the number of records per processing
 
