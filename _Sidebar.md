@@ -8,11 +8,10 @@
 
 [[Apache Kafka]]
 
-[[Stardog]]
-
-[[Scala]]
-
 [[Fast Ingestion and Consumption with Reactive Streams: Akka-Stream]]
+
+[[An Entreprise grade w3c compliant Triple Store: Stardog]]
+
 
 # Capacity Planning
 
