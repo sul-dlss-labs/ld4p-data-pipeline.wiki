@@ -4,7 +4,9 @@
 
 [[Architecture]]
 
-[[Spark - Kafka - Akka-Stream]]
+[[Highly Parallel Stream Processing: Apache Spark]]
+
+[[Apache Kafka]]
 
 [[Fast Ingestion and Consumption with Reactive Streams: Akka-Stream]]
 
@@ -15,9 +17,3 @@
 [[Stardog Capacity Planning]]
 
 [[Kafka Capacity Planning]]
-
-[[XML specification]]
-
-[[Test_create tool]]
-
-[[Pooling tests]]
