@@ -12,7 +12,7 @@
 
 # Capacity Planning
 
-[[Spark Cluster Capacity Planning Heuristic]]
+[[Spark Cluster Capacity Planning]]
 
 [[Stardog Capacity Planning]]
 
