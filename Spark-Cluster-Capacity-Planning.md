@@ -55,16 +55,17 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
     * 
 
 
+### Estimation
+Using a prototype of our final application we have measured (i) the average processing time for a marc21 to Bibframe record conversion, (ii) and the average maximum size that a Record takes in memory. 
 
-Processing time (batch mode result)
-* On a pure batch process we have a minimum of 12s per 429 records ~27ms
 
-Memory Size(batch mode result)
+**Processing time** 
+* ~ 1ms
+
+**Memory Size**
 * 70.3 MB for 6000 marc4j records / this does not account for object that are create by libraries that one use. For instance the XSLT transformer create a lot of object and force lot of GC. 
 * Meaning an average of 11.6 KB per record in their most expensive representation
 
-Streaming result
-* ~10 ms
 
 In a sense our formula means, how long given the total number of record, how many set of records do i need to process in parallel for my total processing time to be under a certain time constraint. knowing that this set will be processed in sequence, and that its total time will be the number of record in the set multiple by the processing time of one record. 
-***
+
