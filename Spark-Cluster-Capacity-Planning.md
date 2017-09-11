@@ -1,3 +1,15 @@
+
+A Spark cluster is in essence a multi-node (i.e. distributed) parallel processing engine. Hence, the first phase of deploying your distributed application for your problem at hand, is to size your cluster to meet your requirements. This activity is what is called Cluster Capacity Planning. In the following we will present an heuristic that can be applied for it, by showcasing how we have actually applied it for our problem. 
+
+
+**Requirements**
+
+***
+
+
+
+
+
 * Step1: decide your processing time requirement
 
     * How many records do you need to process within what time constraint ?
@@ -43,3 +55,4 @@ Streaming result
 * ~10 ms
 
 In a sense our formula means, how long given the total number of record, how many set of records do i need to process in parallel for my total processing time to be under a certain time constraint. knowing that this set will be processed in sequence, and that its total time will be the number of record in the set multiple by the processing time of one record. 
+***
