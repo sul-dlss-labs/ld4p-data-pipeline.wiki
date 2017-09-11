@@ -34,7 +34,7 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
     * Apply the following formula to find out the number of Parallel Processing you will need:
 
-        * Npr = (Ptr * Nr) / time => Npr = (1 ms * 100000) / 30000 ms => Npr = 
+        * Npr = (Ptr * Nr) / time => Npr = (5 ms * 100000) / 30000 ms => Npr = 
 
         * The formula simply means: given the total number of record, how many set of records do i need to 
           process in parallel for my total processing time to be under a certain time constraint. 
@@ -68,8 +68,8 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 Using a prototype of our final application (see Demo/EstimatorStreaming) we have measured (i) the average processing time for a marc21 to Bibframe record conversion, (ii) and the average maximum size that a Record takes in memory. 
 
 
-**Processing time: 10 ms** 
-* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is **10ms**. 
+**Processing time: 5 ms** 
+* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is **5 ms**. 
 
 
 **Memory Size : 12KB**
