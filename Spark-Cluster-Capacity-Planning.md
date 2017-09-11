@@ -34,7 +34,7 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
     * Apply the following formula to find out the number of Parallel Processing you will need:
 
-        * Npr = (Ptr * Nr) / time => Npr = (5 ms * 100000) / 30000 ms => Npr = 
+        * Npr = (Ptr * Nr) / time => Npr = (5 ms * 100000) / 30000 ms => Npr = 16.6 => 17 Parallel Processing.
 
         * The formula simply means: given the total number of record, how many set of records do i need to 
           process in parallel for my total processing time to be under a certain time constraint. 
@@ -43,11 +43,11 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
     * With the Number of Parallel Processing determine the number of records per processing
 
-        * Num record per Parallel Processing = Nr / Npr
+        * Num record per Parallel Processing = Nr / Npr => 100K / 17 = 5882
 
     * Calculate the Maximum size of each partition
 
-        * Size of a Record * Num record per Parallel Processing
+        * Size of a Record * Num record per Parallel Processing => 12 KB * 5882 = 70584
 
 * Step2: set the Virtual Spark cluster parameters
 
