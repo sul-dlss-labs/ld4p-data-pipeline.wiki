@@ -28,13 +28,13 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
     * How many records do you need to process within what time constraint ?
     * 11 millions under 1 hour. If we want to process by mini-batch of 100K, we need to process them in 0.5 minutes.
-    * We need to provision to be able to process 100k record at once in 0.5 minutes a.k.a 30 seconds
+    * Time Constraint = 100k record per 30 seconds
     
 * Step2:
 
     * Apply the following formula to find out the number of Parallel Processing you will need:
 
-        * Npr = (Ptr * Nr) / time
+        * Npr = (Ptr * Nr) / time => Npr = (1 ms * 100000) / 30000 ms => Npr = 
 
         * The formula simply means: given the total number of record, how many set of records do i need to 
           process in parallel for my total processing time to be under a certain time constraint. 
@@ -68,8 +68,8 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 Using a prototype of our final application (see Demo/EstimatorStreaming) we have measured (i) the average processing time for a marc21 to Bibframe record conversion, (ii) and the average maximum size that a Record takes in memory. 
 
 
-**Processing time: 1ms** 
-* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is **1 ms**. 
+**Processing time: 10 ms** 
+* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is **10ms**. 
 
 
 **Memory Size : 12KB**
