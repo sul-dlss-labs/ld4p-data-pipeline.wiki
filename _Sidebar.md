@@ -8,6 +8,10 @@
 
 [[Apache Kafka]]
 
+[[Stardog]]
+
+[[Scala]]
+
 [[Fast Ingestion and Consumption with Reactive Streams: Akka-Stream]]
 
 # Capacity Planning
