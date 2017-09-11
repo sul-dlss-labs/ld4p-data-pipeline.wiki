@@ -32,6 +32,11 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
         * Npr = (Ptr * Nr) / time
 
+        * The formula simply means: given the total number of record, how many set of records do i need to 
+          process in parallel for my total processing time to be under a certain time constraint. 
+          This knowing that this set will be processed in sequence, and that its total time will be the 
+          number of record in the set multiple by the processing time of one record.
+
     * With the Number of Parallel Processing determine the number of records per processing
 
         * Num record per Parallel Processing = Nr / Npr
