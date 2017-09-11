@@ -1,7 +1,7 @@
 # Overview
 [[Quick start]]
 
-[[Browser benefits]]
+[[Fast Ingestion and Consumption with Reactive Streams]]
 
 [[Features]]
 
