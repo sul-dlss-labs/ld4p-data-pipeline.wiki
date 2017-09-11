@@ -47,13 +47,16 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 
     * Calculate the Maximum size of each partition
 
-        * Size of a Record * Num record per Parallel Processing => 12 KB * 5882 = 70584
+        * Size of a Record * Num record per Parallel Processing => 12 KB * 5882 = 70584 KB ~ 70 MB
 
 * Step2: set the Virtual Spark cluster parameters
 
     * Decide the num of executors and how many Core per executors such that it must comply with the following formula:
 
-        * num of executor * num of core per executor <= Num of Parallel Task i.e. Npr
+        * num of executor * num of core per executor >= Num of Parallel Task i.e. Npr
+        * We will Spread as much as possible to gain ingestion speed (There is only one network interface per node)
+        * 4 * 5 >= 17. In practice one should reserve few core the OS and Spark itself 2 to 3 core. Hence we are going to 
+         have Executor of 4 core on 4 machine of at minimum 6 core.
 
     * Calculate  the memory of each executors
 
