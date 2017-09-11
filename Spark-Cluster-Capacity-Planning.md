@@ -60,7 +60,7 @@ Using a prototype of our final application (see Demo/EstimatorStreaming) we have
 
 
 **Processing time** 
-* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is 1 ms. 
+* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is **1 ms**. 
 
 
 **Memory Size**
