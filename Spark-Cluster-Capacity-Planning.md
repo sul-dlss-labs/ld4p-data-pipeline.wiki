@@ -64,10 +64,11 @@ Using a prototype of our final application (see Demo/EstimatorStreaming) we have
 
 
 **Memory Size**
-* To determine the Size it takes for spark to represent our Record in memory, we use the caching operation. This will cache the data in memory. Spark provide in its user interface, the ability to see the amount of memory used to cache. Hence we can determine the size of our information. 
+* To determine the Size it takes for spark to represent our Record in memory as RDD, we use the caching operation. This will cache the data in memory. Spark provide in its user interface, the ability to see the amount of memory used to cache. Hence we can determine the size of our data in memory. 
 
-   * 70.3 MB for 6000 marc4j records / this does not account for object that are create by libraries that one use. For instance the XSLT transformer create a lot of object and force lot of GC. 
-   * Meaning an average of 11.6 KB per record in their most expensive representation
+   * The heaviest representation of our record, is as a marc4j object. Hence we cache that representation for our measure (see Demo/EstimatorStreamApp for more details).
+   * 70.3 MB for 6000 marc4j records (note this does not account for object that are created by libraries that one use. For instance the XSLT transformer create a lot of object and requires lot of GC. So this is your lower Bound) 
+      * Meaning an average of 11.6 KB per record in their most expensive representation, we will round it to 12KB. 
 
 
 In a sense our formula means, how long given the total number of record, how many set of records do i need to process in parallel for my total processing time to be under a certain time constraint. knowing that this set will be processed in sequence, and that its total time will be the number of record in the set multiple by the processing time of one record. 
