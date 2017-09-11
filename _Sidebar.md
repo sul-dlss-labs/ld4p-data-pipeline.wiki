@@ -1,5 +1,5 @@
 # Overview
-[[Quick start]]
+[[Spark Cluster Capacity Planning Heuristic]]
 
 [[Fast Ingestion and Consumption with Reactive Streams]]
 
