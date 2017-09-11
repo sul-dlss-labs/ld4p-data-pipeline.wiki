@@ -1,14 +1,20 @@
+### **Intro**
 
 A Spark cluster is in essence a multi-node (i.e. distributed) parallel processing engine. Hence, the first phase of deploying your distributed application for your problem at hand, is to size your cluster to meet your requirements. This activity is what is called Cluster Capacity Planning. In the following we will present an heuristic that can be applied for it, by showcasing how we have actually applied it for our problem. 
 
 
-**Requirements**
+### **Requirements**
 
 ***
+2 Scenarios: (i) Dumping the catalogue and (ii) Continuous update. 
 
+(i) We have about 1,5 millions Records in our catalogue. We would like that Spark Process them in about 30 minutes maximum. By process we mean, perform their transformation into unreconciled BibFrame Records. 
 
+(ii)In the update Scenario which corresponds to daily records being added/delete/updated, we would like to be able to keep up with a rate of 1000 per second.
 
+Given that the Dump scenario do actually outpace the update scenario in term of requirements, in the next section we will limit ourself to the Capacity planning of the Dump scenario. This means that the Cluster will be over provisioned for the Update Scenario. However using that same heuristic, one can easily decide how to shrink the cluster to meet the requirement of the update scenario. 
 
+***
 
 * Step1: decide your processing time requirement
 
