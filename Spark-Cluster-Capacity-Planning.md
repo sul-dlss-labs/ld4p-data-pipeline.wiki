@@ -59,11 +59,11 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 Using a prototype of our final application (see Demo/EstimatorStreaming) we have measured (i) the average processing time for a marc21 to Bibframe record conversion, (ii) and the average maximum size that a Record takes in memory. 
 
 
-**Processing time** 
+**Processing time: 1ms** 
 * Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is **1 ms**. 
 
 
-**Memory Size**
+**Memory Size : 12KB**
 * To determine the Size it takes for spark to represent our Record in memory as RDD, we use the caching operation. This will cache the data in memory. Spark provide in its user interface, the ability to see the amount of memory used to cache. Hence we can determine the size of our data in memory. 
 
    * The heaviest representation of our record, is as a marc4j object. Hence we cache that representation for our measure (see Demo/EstimatorStreamApp for more details).
@@ -71,5 +71,5 @@ Using a prototype of our final application (see Demo/EstimatorStreaming) we have
       * Meaning an average of 11.6 KB per record in their most expensive representation, we will round it to 12KB. 
 
 
-In a sense our formula means, how long given the total number of record, how many set of records do i need to process in parallel for my total processing time to be under a certain time constraint. knowing that this set will be processed in sequence, and that its total time will be the number of record in the set multiple by the processing time of one record. 
+ 
 
