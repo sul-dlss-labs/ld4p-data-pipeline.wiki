@@ -60,7 +60,8 @@ Using a prototype of our final application (see Demo/EstimatorStreaming) we have
 
 
 **Processing time** 
-* ~ 1ms
+* Spark provides some built-in metrics available on its GUI. Using these metrics we could determine that the average time to process one record is 1 ms. 
+
 
 **Memory Size**
 * 70.3 MB for 6000 marc4j records / this does not account for object that are create by libraries that one use. For instance the XSLT transformer create a lot of object and force lot of GC. 
