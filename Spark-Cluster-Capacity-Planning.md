@@ -27,7 +27,8 @@ Note, we are using spark streaming, to process our dump. This has the advantage 
 * Step1: decide your processing time requirement
 
     * How many records do you need to process within what time constraint ?
-    * 1,5 millions under 30 minutes
+    * 11 millions under 1 hour. If we want to process by mini-batch of 100K, we need to process them in 0.5 minutes.
+    * We need to provision to be able to process 100k record at once in 0.5 minutes a.k.a 30 seconds
     
 * Step2:
 
