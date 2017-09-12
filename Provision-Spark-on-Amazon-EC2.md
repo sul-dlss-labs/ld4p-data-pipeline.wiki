@@ -1,5 +1,6 @@
 Update:  There is work in progress to update the installed versions in
 - https://github.com/sul-dlss/spark-ec2/ - branch spark-2.2.0
+- https://ld-stanford.myjetbrains.com/youtrack/issue/LD4P-40
 
 For some detailed instructions on doing it by-hand:
 - https://sparkour.urizone.net/recipes/installing-ec2/
