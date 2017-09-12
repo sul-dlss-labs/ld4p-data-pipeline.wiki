@@ -39,6 +39,7 @@ Applying tags to slave nodes
 Applying tags to volumes
 
 # ignore some temporary ssh connection failures
+# lots of provisioning details...
 
 Done!
 ```
@@ -47,8 +48,20 @@ Done!
 ## Login
 
 ```
-./spark-ec2 -k ld4p -i ld4p.pem -r us-west-2 login ld4p-pipe
+./spark-ec2 -k ld4p -i "${HOME}/.ssh/ld4p.pem -r us-west-2 login ld4p_dev_spark
 ```
+
+## Submit a Spark Job
+
+Once logged in, the `/root/spark` path is where spark is installed.  To submit a job, e.g.
+```
+MASTER_PRIV_IP="spark://ip-172-31-42-178.us-west-2.compute.internal:7077"
+
+/root/spark/bin/spark-submit --class org.apache.spark.examples.SparkPi \
+  --master ${MASTER_PRIV_IP} \
+  /root/spark/examples/jars/spark-examples_2.11-2.2.0.jar 100
+```
+
 
 ## Additional Notes
 
