@@ -6,12 +6,18 @@ git clone git@github.com:sul-dlss/spark-ec2.git
 cd spark-ec2
 
 TAGS="Group:ld4p_dev_spark,Manager:${USER},Service:spark,Stage:dev"
+
+# NOTE:  the "vpc-id" must be copied from the EC2 console dashboard (top right corner)
+# NOTE:  the "ami-6e1a0117" is an Ubuntu 16.04 system
+
 ./spark-ec2 --key-pair=ld4p --identity-file=~/.ssh/ld4p.pem \
---region=us-west-2 --zone=all \
---master-instance-type=c4.2xlarge \
---instance-type=c4.2xlarge --slaves 3 \
---ami=ami-6e1a0117 --no-ganglia --additional-tags="${TAGS}" \
-launch ld4p-pipe
+  --vpc-id=vpc-d84467b3 \
+  --ami=ami-6e1a0117 --region=us-west-2 --zone=all \
+  --master-instance-type=c4.xlarge \
+  --instance-type=c4.2xlarge --slaves 3 \
+  --no-ganglia --additional-tags="${TAGS}" --tag-volumes \
+  --additional-security-group=ld4p_dev_ssh_security_group \
+  launch ld4p-pipe
 ```
 
 It should complete with something like:
