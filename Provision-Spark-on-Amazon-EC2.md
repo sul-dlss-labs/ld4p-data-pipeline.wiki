@@ -5,7 +5,8 @@ An LD4P Spark cluster can be created using:
 git clone git@github.com:sul-dlss/spark-ec2.git
 cd spark-ec2
 
-./spark-ec2 --key-pair=ld4p --identity-file=~/.ssh/ld4p.pem --region=us-west-2 --master-instance-type=c4.2xlarge --instance-type=c4.2xlarge --slaves 3 --ami=ami-6e1a0117 --zone=all --no-ganglia --additional-tags="" launch ld4p-pipe
+TAGS="Group:ld4p_dev_spark,Manager:${USER},Service:spark,Stage:dev"
+./spark-ec2 --key-pair=ld4p --identity-file=~/.ssh/ld4p.pem --region=us-west-2 --master-instance-type=c4.2xlarge --instance-type=c4.2xlarge --slaves 3 --ami=ami-6e1a0117 --zone=all --no-ganglia --additional-tags="${TAGS}" launch ld4p-pipe
 ```
 
 It should complete with something like:
