@@ -48,7 +48,8 @@ Done!
 ## Login
 
 ```
-./spark-ec2 -k ld4p -i "${HOME}/.ssh/ld4p.pem -r us-west-2 login ld4p_dev_spark
+./spark-ec2 --key-pair=ld4p --identity-file="${HOME}/.ssh/ld4p.pem" \
+  --region=us-west-2 login ld4p_dev_spark
 ```
 
 ## Submit a Spark Job
