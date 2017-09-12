@@ -8,23 +8,35 @@ cd spark-ec2
 TAGS="Group:ld4p_dev_spark,Manager:${USER},Service:spark,Stage:dev"
 
 # NOTE:  the "vpc-id" must be copied from the EC2 console dashboard (top right corner)
-# NOTE:  the "ami-6e1a0117" is an Ubuntu 16.04 system
+# NOTE:  there is an --ami option, but leave it alone so the scripts are compatible with the default ami
 
 ./spark-ec2 --key-pair=ld4p --identity-file="${HOME}/.ssh/ld4p.pem" \
   --vpc-id=vpc-d84467b3 \
-  --ami=ami-6e1a0117 --region=us-west-2 --zone=all \
+  --region=us-west-2 --zone=all \
   --master-instance-type=c4.xlarge \
   --instance-type=c4.2xlarge --slaves 3 \
   --no-ganglia --additional-tags="${TAGS}" --tag-volumes \
   --additional-security-group=ld4p_dev_ssh_security_group \
-  launch ld4p-pipe
+  launch ld4p_dev_spark
 ```
 
-It should complete with something like:
+It should respond with something like:
 ```
-Connection to ec2-52-41-0-58.us-west-2.compute.amazonaws.com closed.
-Spark standalone cluster started at http://ec2-52-41-0-58.us-west-2.compute.amazonaws.com:8080
-Ganglia started at http://ec2-52-41-0-58.us-west-2.compute.amazonaws.com:5080/ganglia
+Setting up security groups...
+Creating security group ld4p_dev_spark-master
+Creating security group ld4p_dev_spark-slaves
+Searching for existing cluster ld4p_dev_spark in region us-west-2...
+Launching instances...
+Launched 1 slave in us-west-2a, regid = r-0ae9a3c77a4699eb7
+Launched 1 slave in us-west-2b, regid = r-0606edc02e95179c0
+Launched 1 slave in us-west-2c, regid = r-0473d248b899620e6
+Launched master in us-west-2c, regid = r-03f617264d2f7ce11
+Waiting for AWS to propagate instance metadata...
+Applying tags to master nodes
+Applying tags to slave nodes
+Applying tags to volumes
+
+
 Done!
 ```
 
