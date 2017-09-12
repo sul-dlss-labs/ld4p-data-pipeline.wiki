@@ -9,6 +9,7 @@ TAGS="Group:ld4p_dev_spark,Manager:${USER},Service:spark,Stage:dev"
 
 # NOTE:  the "vpc-id" must be copied from the EC2 console dashboard (top right corner)
 # NOTE:  there is an --ami option, but leave it alone so the scripts are compatible with the default ami
+#        - it did not work with an ubuntu 16.04 image
 
 ./spark-ec2 --key-pair=ld4p --identity-file="${HOME}/.ssh/ld4p.pem" \
   --vpc-id=vpc-d84467b3 \
