@@ -37,6 +37,7 @@ Applying tags to master nodes
 Applying tags to slave nodes
 Applying tags to volumes
 
+# ignore some temporary ssh connection failures
 
 Done!
 ```
