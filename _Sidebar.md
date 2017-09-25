@@ -6,7 +6,7 @@
 
 [[Architecture]]
 
-[[Highly Parallel Stream Processing: Apache Spark]]
+[[Highly Parallel Stream Processing: Spark Streaming]]
 
 [[Apache Kafka]]
 
