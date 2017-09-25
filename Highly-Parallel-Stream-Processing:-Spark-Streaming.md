@@ -1,1 +1,1 @@
-[Spark Streaming](https://spark.apache.org/docs/latest/streaming-programming-guide.html)
+Documentation on Spark Streaming can be found here: [Spark Streaming](https://spark.apache.org/docs/latest/streaming-programming-guide.html)
