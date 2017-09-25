@@ -10,7 +10,7 @@
 
 [[Apache Kafka]]
 
-[[Fast Ingestion and Consumption with Reactive Streams: Akka-Stream]]
+[[Fast Production and Consumption with Reactive Streams: Akka-Stream]]
 
 [[An Entreprise grade w3c compliant Triple Store: Stardog]]
 
