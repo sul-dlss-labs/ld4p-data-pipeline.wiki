@@ -1,1 +1,1 @@
-Work in Progress
+Documentation about Stardog can be found on the official website: https://www.stardog.com/docs/
