@@ -1,1 +1,1 @@
-Documentation about Stardog can be found on the official website: https://www.stardog.com
+Documentation about Stardog can be found on the official website: [Stardog](https://www.stardog.com/)
