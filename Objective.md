@@ -1,1 +1,2 @@
-Work In Progress
+The project aims at continuously making the Marc21 Bibliographic data coming from Symphony, available as BibFrame RDF Data available for downstream systems such as tripleStore or SearchStore for Linked-data/Semantic Web Exploitation.
+That is, building a pipeline that takes cataloguing data as they come and are updated, transform them as BibFrame RDF Data, and make them available for consumption by an unlimited number of Downstream system, with an eventual consistence guarantee. 
