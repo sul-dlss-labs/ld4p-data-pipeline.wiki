@@ -16,7 +16,7 @@ From a Pipeline Architecture point of view:
 
 -A Dump scenario happens once and that is it. It is not something done continuously. It is the first step of a continuous pipeline. It is an initial conversion pipeline on its own. It is separated from a continuous pipeline because it has different requirements. In a dump, full parallelization is possible at each stage of the pipeline. Indeed the order of the propagation does not matter at all. What we want is simply to replicate the data in a different format in whatever downstream system we have. 
 
-–The update pipeline however (see LD4P-37) which comprise new creation as much as changes (or deletion), need to have its order respected. We don't want the update event of a record (in practice here it means the record) to be propagated before its creation event. Order Matter ! Some Parallelization is still possible during the transformation in spark streaming, but re-ordering will need to happen when sent back in the topic for consumption by consumer. 
+–The update pipeline however which comprise new creation as much as changes (or deletion), need to have its order respected while running continuously. We don't want the update event of a record (in practice here it means the record) to be propagated before its creation event. **Order Matter** ! Some Parallelization is still possible during the transformation in spark streaming, but re-ordering will need to happen when sent back in the topic for consumption by consumer. 
 
 
 
