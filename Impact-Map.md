@@ -2,10 +2,10 @@ An Impact Map is an artifact of the Behavior Driven Development (BDD) . In short
 
 An impact map is a mind-map built during a conversation, or series of conversations, between stakeholders and members of the development team. The conversation centers around four types of questions:
 
-Why? (Goal)
-Who? (Who is impacted)
-What?(What capabilities do the impacted stakeHolder requires to contribute to the goal)
-How? (The features that will support the capabilities)
+ - Why? (Goal)  
+ - Who? (Who is impacted)  
+ - What?(What capabilities do the impacted stakeHolder requires to contribute to the goal)  
+ - How? (The features that will support the capabilities)
 
 Using this approach we have provided an Impacts MAP of the Ld4P initiatives and situated our work within it for clarity purpose.
 
