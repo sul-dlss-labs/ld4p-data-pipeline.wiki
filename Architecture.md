@@ -1,4 +1,4 @@
-### Architecture of the Proof of Concept
+## Architecture of the Proof of Concept
 
 The figure below depict the Architecture of our Data-Pipeline.
 It shows that our Infrastructure is based on 3 mains technologies: (i) [Spark Streaming](https://github.com/sul-dlss/ld4p-data-pipeline/wiki/Highly-Parallel-%26-Distributed-Stream-Processing%3A-Spark-Streaming), which ensure a highly parallel and distributed (Cluster-based)  marc21 to bibframe transformation, as marc21 records are being streamed to it; (ii) [Kafka](https://github.com/sul-dlss/ld4p-data-pipeline/wiki/Apache-Kafka) which serves as a fault tolerant temporary buffer (messaging system) within the infrastructure, effectively decoupling Producer and Consumers; and (iii) [Akka-stream](https://github.com/sul-dlss/ld4p-data-pipeline/wiki/Fast-Production-and-Consumption-with-Reactive-Streams%3A-Akka-Stream) which enables to write reactive stream based component to support fast asynchronous fault tolerant data production and consumption in and out of the pipeline.    
@@ -20,12 +20,14 @@ From a Pipeline Architecture point of view:
 
 –The update pipeline however which comprise new creation as much as changes (or deletion), need to have its order respected while running continuously. We don't want the update event of a record (in practice here it means the record) to be propagated before its creation event. **Order Matter** ! Some Parallelization is still possible during the transformation in spark streaming, but re-ordering will need to happen when sent back in the topic for consumption by consumer. 
 
+## BackGround: 
+
 ### Why Kafka and Spark for a Data Pipeline
 
 [Spark/Kafka for a Linked-Data Pipeline](https://drive.google.com/open?id=0BxePiQm-pAaMdGlCX2dwRnpWTjA)
 
 
-### BackGround: Architecture of our first Workflow in producing Linked-Data
+### A Proposed Architecture for producing Linked-Data leveraging our Legacy Cataloguing system (Workflow1)
 
 
 
