@@ -8,7 +8,7 @@ It shows that our Infrastructure is based on 3 mains technologies: (i) Spark Str
 
 ***
 
-Zooming further in, we can see that the Architecture actually 2 pipelining job, represented by the "Dump" component and the "Update" Component. This is because that's actually how the pipeline is support to work first we replicate/transform the full dump of the Cataloguing, and then propagate the new creation/update/Deletion on a continious Basis. 
+Zooming further in, we can see that the Architecture actually showcase 2 pipelining jobs, represented by the "Dump" components and the "Update" Components. This is because that's actually how the pipeline is support to work, first we replicate/transform the full dump of the Catalogue, and then propagate the new creation/update/Deletion on a continuous Basis. 
 
-The reason those 2 pipelining jobs are separated, is because their requirements are different. Where, Processing a Dump of the Cataloguing, do no ordering in which records is processed first, this actually matter when processing Continous Update/New Creation/Deletion. Indeed, in the later scenario, ......
+The reason those 2 pipelining jobs are separated, is because their requirements are different. Where, Processing a Dump of the Catalogue, do no ordering in which records is processed first, this actually matter when processing Continous Update/New Creation/Deletion. Indeed, in the later scenario, ......
 
