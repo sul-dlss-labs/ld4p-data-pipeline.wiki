@@ -6,6 +6,6 @@ In the context of Big Data / Fast Data infrastructure, the difference is not in 
 
 -If for a specific operation, let say an analytical operation, one require to load all the data in memory, then that job will be a batch job. E.g. Finding the percentage of student that succeed in one go (Bachelor to Master) in the past 5 years. 
 
--If however the data can be consumed and processed by chunk because of the nature of the operation or the requirements (We want result as they come or over period of time), then that job is a streaming job. 
+-If however the data has to be consumed and processed by chunk because of the nature of the data (e.g. unbounded set) or the requirements of the operation (e.g. we want result as they come per time period), then that job is a streaming job. 
 
-In our case, we are doing an ETL Job, which can be handle both ways when it comes to the Dump scenario. However we decided for the streaming approach, as it is less costly in term of memory and allow to have result immediately after we start the process. Beside the same process can be reused that way for both the finite case (Dump) and the unbounded case (Update). 
+In our case, we are doing an ETL Job. The Dump Scenario be handle both ways. The update by nature can only be handle by chunck. We have therefore decided for the streaming approach, as it is less costly in term of memory and allow to have result immediately after we start the process. Beside the same process can be reused that way for both the finite case (Dump) and the unbounded case (Update). 
