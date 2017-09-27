@@ -1,1 +1,6 @@
+
+You can find a presentation about building a Linked-data Pipeline for DLSS based on Spark & Kafka. The section on Spark is pretty detailed, providing detailed on why we want to use it, and how it works, and the advantage that it provides.
+
+[Spark/Kafka for a Linked-Data Pipeline](https://drive.google.com/open?id=0BxePiQm-pAaMdGlCX2dwRnpWTjA)
+
 Documentation on Spark Streaming can be found here: [Spark Streaming](https://spark.apache.org/docs/latest/streaming-programming-guide.html)
