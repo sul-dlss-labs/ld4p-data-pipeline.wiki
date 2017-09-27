@@ -5,4 +5,4 @@ Documentation on Spark Streaming can be found here: [Spark Streaming](https://sp
 
 You will find our spark applications in the project **SparkStreamingConvertors** which aggregate our convertors component projects. Note that those are applications supposed to be submitted to a spark cluster. 
 
-The Demos Projects aggregate among other some Spark demo project to learn and play around with: **EstimatorStreamingApp** (Spark Streaming), **EstimatorApp** (Spark Batch), **MarcXMLtoBibFrame** (Spark Batch)
+Furthermore the Demo project aggregates among others, some Spark demos projects to learn and play around with: **EstimatorStreamingApp** (Spark Streaming), **EstimatorApp** (Spark Batch), **MarcXMLtoBibFrame** (Spark Batch)
