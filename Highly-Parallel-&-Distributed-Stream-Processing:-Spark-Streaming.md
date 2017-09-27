@@ -3,6 +3,6 @@ In the following, we provide a presentation about building a Linked-data Pipelin
 
 Documentation on Spark Streaming can be found here: [Spark Streaming](https://spark.apache.org/docs/latest/streaming-programming-guide.html)
 
-You will find our spark applications in the project **SparkStreamingConvertors** which aggregate our convertors component. Those are applications supposed to be submitted to a spark cluster. 
+You will find our spark applications in the project **SparkStreamingConvertors** which aggregate our convertors component projects. Note that those are applications supposed to be submitted to a spark cluster. 
 
 The Demos Projects aggregate among other some Spark demo project to learn and play around with: **EstimatorStreamingApp** (Spark Streaming), **EstimatorApp** (Spark Batch), **MarcXMLtoBibFrame** (Spark Batch)
