@@ -6,3 +6,5 @@ This project would allow to leverage the current Cataloguing Infrastructure to a
 
 
 For more details about where this project fits in the Ld4P initiative check the [Impact Map](https://github.com/sul-dlss/ld4p-data-pipeline/wiki/Impact-Map)
+
+The overall Architecture of the Infrastructure can be found here: [Architecture] (https://github.com/sul-dlss/ld4p-data-pipeline/wiki/Architecture)
