@@ -29,6 +29,7 @@ From a Pipeline Architecture point of view:
 
 ### A Proposed Architecture for producing Linked-Data leveraging our Legacy Cataloguing system (Workflow1)
 
+The Proof of Concept introduced above, partially instantiate the Architecture Depicted below
 
 <a href="https://drive.google.com/uc?export=view&id=0BxePiQm-pAaMNWlGR0JOX1RWTGc"><img src="https://drive.google.com/uc?export=view&id=0BxePiQm-pAaMNWlGR0JOX1RWTGc" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
