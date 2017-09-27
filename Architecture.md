@@ -8,8 +8,9 @@ It shows that our Infrastructure is based on 3 mains technologies: (i) Spark Str
 
 ***
 
-Zooming further in, we can see that the Architecture do showcases 2 pipelining jobs, represented by the "Dump" components and the "Update" Components. This is because that's actually how the pipeline is support to work, first we replicate/transform the full dump of the Catalogue, and then propagate the new creation/update/Deletion on a continuous Basis. 
-From a Pipeline Architecture point of view, a Dump scenario happens once and that is it. It is not something done continuously. It is the first step of a continuous pipeline. In other words, first we dump and convert and then update with whatever comes from the upstream system.
+Zooming further in, we can see that the Architecture do showcases 2 pipelining jobs, represented by the "Dump" components and the "Update" Components. This is because a continuous pipeline is actually a 2 step process. That is, (a) first we replicate/transform the full dump of the Catalogue, (b) and then we propagate the new creation/update/Deletion on a continuous Basis. 
+
+From a Pipeline Architecture point of view, a Dump scenario happens once and that is it. It is not something done continuously. It is the first step of a continuous pipeline. 
 
 –It is an initial conversion pipeline on its own. It is separated from a continuous pipeline because it has different requirements. In a dump, full parallelization is possible at each stage of the pipeline. Indeed the order of the propagation does not matter at all. What we want is simply to replicate the data in a different format in whatever downstream system we have. 
 
