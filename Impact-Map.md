@@ -7,7 +7,8 @@ An impact map is a mind-map built during a conversation, or series of conversati
  - What?(What capabilities do the impacted stakeHolder requires to contribute to the goal)  
  - How? (The features that will support the capabilities)
 
-Using this approach we have provided an Impacts MAP of the Ld4P initiatives and situated our work within it for clarity purpose.
+
+We have used this approach to provide for a quick overview of the overall Ld4P initiative, and where this works fits into it. That's it, Why, who it does impact, the capabilities required by the stake holder to contribute to the goal, and the features to support those capabilities. See Below
 
 The Impact Map of the Project can downloaded here: [Ld4p-Data-Pipeline Impact Map](https://drive.google.com/open?id=0BxePiQm-pAaMRjR3Q09sTWNLREE)
 
