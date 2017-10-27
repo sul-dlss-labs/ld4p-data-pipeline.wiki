@@ -8,7 +8,7 @@
 
 [[Batch Processing Vs Streaming Processing in the Context of Big/Fast Data]]
 
-[[Highly Parallel & Distributed Stream Processing: Spark Streaming]]
+[[Highly Parallel and Distributed Stream Processing: Spark Streaming]]
 
 [[Apache Kafka]]
 
