@@ -24,3 +24,5 @@ We use [Akka-stream](http://doc.akka.io/docs/akka/2.5/scala/stream/index.html) d
 -The project **ReactiveConsumers** and **ReactiveProducers** contains the components that make use of AKKA-Stream
 
 -For a easier introduction, and to play around with, check the projects **ReactiveFolderCopier, ReactiveFolderReader, ReactiveKafkaFsProducer** within the Demos projects which aggregate all our demos.
+
+-[Our Demo introduction to Reactive Stream](https://www.youtube.com/watch?v=KlNs9z5YdyY&feature=youtu.be)
