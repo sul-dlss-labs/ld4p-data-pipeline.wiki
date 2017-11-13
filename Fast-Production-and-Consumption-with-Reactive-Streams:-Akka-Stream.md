@@ -25,4 +25,4 @@ We use [Akka-stream](http://doc.akka.io/docs/akka/2.5/scala/stream/index.html) d
 
 -For a easier introduction, and to play around with, check the projects **ReactiveFolderCopier, ReactiveFolderReader, ReactiveKafkaFsProducer** within the Demos projects which aggregate all our demos.
 
--[Our Demo introduction to Reactive Stream](https://www.youtube.com/watch?v=KlNs9z5YdyY&feature=youtu.be)
+-[Our Demo Introduction to Reactive Streams backed by the Demo project mentioned above](https://www.youtube.com/watch?v=KlNs9z5YdyY&feature=youtu.be)
