@@ -31,5 +31,5 @@ From a Pipeline Architecture point of view:
 
 * The Proof of Concept introduced above, partially instantiates the Architecture depicted below.
 
-<a href="https://drive.google.com/uc?export=view&id=0BxePiQm-pAaMNWlGR0JOX1RWTGc"><img src="https://drive.google.com/uc?export=view&id=0BxePiQm-pAaMNWlGR0JOX1RWTGc" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1YWqUGt9wk8MbZ5dWGY8TCuyHWMxiKrrG"><img src="https://drive.google.com/uc?export=view&id=1YWqUGt9wk8MbZ5dWGY8TCuyHWMxiKrrG" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
